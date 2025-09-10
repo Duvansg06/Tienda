@@ -1,0 +1,91 @@
+
+.titulo{
+    text-align: center;
+    margin-top: 20px;
+    color: black;
+}
+
+.cajaForm h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: -20px;
+   
+}
+
+
+.cajaForm{
+    background-color: black;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    color: rgb(110, 180, 174) ;
+    text-align: center;
+}
+.formulario{
+    /* background-color: yellowgreen; */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#contrasena{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#usuario{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cajaForm label{
+   font-size: 20px; 
+   margin-top: 10px;
+   font-family:'Times New Roman', Times, serif;
+}
+
+
+
+
+.cajaForm input{
+     border-radius: 5px 5px ;
+    height: 25px;
+    width: 200px;
+    border: none;
+}
+
+.cajaForm button{
+    margin-top: 30px;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    color: black;
+    font-size: 11px;
+    cursor: pointer;
+    border: none;
+}
+
+.button{
+    justify-content: center;
+    display: flex;
+    margin-top: 10px;
+}
+
+.imglogo img{
+    width: 40px;
+    height: 40px;
+}
+
+.imglogo{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    /* background-color: antiquewhite; */
+  
+}

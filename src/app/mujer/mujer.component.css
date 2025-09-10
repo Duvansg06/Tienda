@@ -1,0 +1,60 @@
+.titulo h1{
+    display: flex;
+    justify-content: center;
+    color:rgb(110, 180, 174) ;
+    font-size: 23px;
+    margin-top: 40px;
+}
+
+.buscador{
+    display: flex;
+    /* justify-content: center; */
+    margin-top: 20px;
+    /* background-color: rgb(110, 180, 174); */
+    padding: 10px 80px; 
+}
+
+
+.buscador input{
+    width: 250px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    background-color: rgb(247, 246, 246);
+    font-size: 13px;
+    padding: 5px 10px;
+}
+
+
+.contenedor{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.contenedor img{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.contenedor h3{
+    color:rgb(110, 180, 174);
+    font-size: 20px;
+}
+
+.contenedor button{
+    background-color: rgb(110, 180, 174);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.tenis p {
+    color: rgb(199, 99, 5);
+}

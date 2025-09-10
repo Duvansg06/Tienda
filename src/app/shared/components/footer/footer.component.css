@@ -1,0 +1,21 @@
+.footer-container {
+  background-color: #f8f9fa;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.footer-container ul a{
+    text-decoration: none;
+    color: black;
+    list-style: none;
+    margin-right: 15px;  
+}
+.logosRedes{
+    display: flex;
+    justify-content: space-around;
+    font-size: 25px;
+    align-items: center;
+}

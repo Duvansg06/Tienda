@@ -1,0 +1,181 @@
+<app-header></app-header>
+<!-- <app-nav></app-nav> -->
+
+<div class="titulo">
+  <h1>Crear una cuenta</h1>
+</div>
+
+<div class="formulario">
+    <div class="cajaForm">
+    
+    <label for="nombre">Nombre de Usuario</label>
+    <input type="text" id="nombre" [(ngModel)]="nombre" name="nombre">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" [(ngModel)]="email" name="email">
+
+    <label for="contrasena">Contraseña</label>
+    <input type="password" id="contrasena" [(ngModel)]="contrasena" name="contrasena">
+
+    <button (click)="registrar()">Registrarse</button>
+
+    <p style="color: green;">{{ mensaje }}</p>
+
+    <div class="imglogo">
+        <img src="assets/imgLogo.jpeg" alt="">
+    </div>
+    </div>
+</div>
+
+
+
+
+
+
+<!-- <div class="formulario">
+  <div class="cajaForm">
+    <form (ngSubmit)="onRegister()" #registerForm="ngForm">
+
+      <label for="nombre">Nombre</label>
+      <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        required
+        [(ngModel)]="nombre()"
+        (ngModelChange)="nombre.set($event)" />
+
+      <br>
+
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required
+        [(ngModel)]="email()"
+        (ngModelChange)="email.set($event)" />
+
+      <br>
+
+      <label for="contraseña">Contraseña</label>
+      <input
+        type="password"
+        id="contraseña"
+        name="contraseña"
+        required
+        [(ngModel)]="contraseña()"
+        (ngModelChange)="contraseña.set($event)" />
+
+      <div class="button">
+        <button type="submit">Registrar</button>
+      </div>
+    </form>
+
+    <p style="color: green;">{{ mensaje() }}</p>
+  </div> -->
+<!-- </div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="titulo">
+  <h1>Crear una cuenta</h1>
+</div>
+
+<div class="formulario">
+  <div class="cajaForm">
+    <form (ngSubmit)="onRegister()">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" [(ngModel)]="nombre()" name="nombre">
+
+      <br>
+
+      <label for="email">Correo electrónico</label>
+      <input type="email" id="email" [(ngModel)]="email()" name="email">
+
+      <br>
+
+      <label for="contraseña">Contraseña</label>
+      <input type="password" id="contraseña" [(ngModel)]="contraseña()" name="contraseña">
+
+      <div class="button">
+        <button type="submit">Registrarse</button>
+      </div>
+    </form>
+
+    <p>{{ mensaje() }}</p>
+  </div>
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="titulo">
+    <h1>Crear una cuenta</h1>
+</div>
+
+<div class="formulario">
+    <div class="cajaForm">
+
+        <form action="">
+           
+            <label for="Usuario">Nombre</label>
+            <input type="text" name="nombre" id="nombre">
+            <br>
+            <label for="Email">Email</label>
+            <input type="email" name="email" id="email">
+            <br>
+            <label for="Contraseña">Contraseña</label>
+            <input type="password" name="contraseña" id="contraseña">
+
+            <div class="button">
+                <button>Iniciar Sesión</button>
+            </div>
+            
+        </form>
+    </div>
+</div> -->
+
+<app-footer></app-footer>
+

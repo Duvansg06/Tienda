@@ -1,0 +1,36 @@
+.encabezado{
+    display: flex;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    justify-content: space-between;
+}
+.encabezado h1{
+    font-size: 28px;
+    color: #333;
+    margin: 0;
+    margin-left: 110px;
+   
+}
+.encabezado img{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+.links ul{
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+    list-style: none;
+    font-size: 15px;
+    
+}
+
+.links ul li a{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s;
+    /* background-color: aqua; */
+}

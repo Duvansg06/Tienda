@@ -1,0 +1,27 @@
+<app-headeruno 
+  [estaLogueado]="true" 
+  (cerrarSesion)="cerrarSesion()">
+</app-headeruno>
+
+<app-nav></app-nav>
+<div class="titulo">
+    <h1>Bienvenido a la sesión de novedades</h1>
+</div>
+
+<div class="buscador">
+  <input type="text" placeholder="Buscar tenis..."
+         [(ngModel)]="terminoBusqueda" />
+</div>
+
+
+
+<div class="contenedor">
+    <div class="tenis" *ngFor="let producto of productosFiltrados">
+        <img [src]="producto.imagen" alt="">
+        <h3>{{ producto.descripcion }}</h3>
+        <p>{{ producto.tallas }}</p>
+        <p>{{ producto.precio }}</p>
+        <button>COMPRAR</button>
+    </div>
+</div>
+<app-footer></app-footer>

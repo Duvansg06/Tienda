@@ -1,0 +1,77 @@
+<app-header></app-header>
+<!-- <app-nav></app-nav> -->
+
+<div class="titulo">
+  <h1>{{ titulo() }}</h1>
+</div>
+
+<div class="formulario">
+  <div class="cajaForm">
+   <form (ngSubmit)="onLogin()">
+  <label for="usuario">Correo electrónico</label>
+  <input type="text" id="usuario" [(ngModel)]="usuario" name="usuario">
+
+  <br>
+
+  <label for="contrasena">Contraseña</label>
+  <input type="password" id="contrasena" [(ngModel)]="contrasena" name="contrasena">
+
+  <div class="button">
+    <button type="submit">Ingresar</button>
+  </div>
+
+  <p>{{ mensaje }}</p>
+
+  <div class="imglogo">
+    <img src="/assets/imgLogo.jpeg" alt="">
+  </div>
+</form>
+    
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="titulo">
+    <h1>{{titulo()}}</h1>
+</div>
+
+<div class="formulario">
+    <div class="cajaForm">
+        <form action="">
+           
+            <label for="Usuario">Usuario</label>
+            <input type="text" name="usuario" id="usuario" [value]="usuario()">
+            <br>
+            <label for="Contraseña">Contraseña</label>
+            <input type="password" name="contraseña" id="contraseña" [value]="contraseña()">
+
+            <div class="button">
+                <button>Iniciar Sesión</button>
+            </div>
+            
+        </form>
+    </div>
+</div> -->
+<app-footer></app-footer>
