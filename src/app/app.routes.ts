@@ -17,5 +17,5 @@ export const routes: Routes = [
     { path: 'novedades', component: NovedadesComponent },
     { path: 'hombre', component: HombreComponent },
     { path: 'register', component: RegisterComponent },
-    { path: 'home-uno', component: HomeUnoComponent }
+    { path: 'home-uno', component: HomeUnoComponent }, 
 ];
