@@ -26,19 +26,19 @@ export class MujerComponent {
 
  productos = signal<Producto[]>([
   {
-    imagen: "assets/tenis5.jpeg" ,
+    imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982500/tenis5_duj216.jpg" ,
     descripcion: "Nike Air Force 1 Shadow",
     tallas: "Talla: 5 - 6 - 7 - 8",
     precio: '$320.000'
   },
   {
-    imagen: "assets/tenis6.jpeg",
+    imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982499/tenis6_dqqjfn.jpg",
     descripcion: "Nike Air Max Verona",
     tallas: "Talla: 5 - 6 - 7 - 8", 
     precio: "$300.000"
   },
   {
-    imagen: "assets/tenis7.jpeg",
+    imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1758194671/tenis7_pssc0c.jpg",
     descripcion: "Nike Air Max Dia SE",
     tallas: "Talla: 5 - 6 - 7 - 8",
     precio: "$350.000"

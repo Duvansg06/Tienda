@@ -12,6 +12,12 @@
    
 }
 
+.mensaje{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: rgb(110, 180, 174) ;
+}
 
 .cajaForm{
     background-color: black;
@@ -88,4 +94,13 @@
     margin-top: 20px;
     /* background-color: antiquewhite; */
   
+}
+
+.exito {
+  color: green;
+  font-weight: bold;
+}
+.error {
+  color: red;
+  font-weight: bold;
 }

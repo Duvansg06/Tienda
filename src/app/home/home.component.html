@@ -2,11 +2,13 @@
   [estaLogueado]="estaLogueado" 
   (cerrarSesion)="cerrarSesion()">
 </app-header>
-<app-nav *ngIf="estaLogueado"></app-nav>
 
-<div class="titulo">
-    <h1>Bienvenido {{user.name}}</h1>
-</div>
+
+<h1 [ngClass]="{ 'titulo-centrado': true, 
+'logueado': estaLogueado, 'invitado': !estaLogueado }">
+  Bienvenido {{ user.name || 'invitado' }}
+</h1>
+
 <div class="video-portada">
  <video autoplay muted loop playsinline>
     <source src={{video()}} type="video/mp4">

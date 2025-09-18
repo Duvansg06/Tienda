@@ -26,15 +26,11 @@ interface Producto {
 })
 export class HombreComponent {
     protected readonly titulo = signal ("Bienvenido a la sección de hombres");
-    // protected readonly descripcionTenis1 = signal ("Air Jordan 1 Retro High OG");
-    // protected readonly tallasTenis1 = signal("Talla 10 - 11 - 12 - 13");
-    // protected readonly precioTenis1 = signal("$300.000");
-    // protected readonly imagenTenis1 = signal("assets/tenis1.png");
-
+  
 
     productos = signal<Producto[]>([
     {
-      imagen: "assets/tenis1.png",
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982501/tenis1_mkxxj9.png",
       descripcion: 'Nike Air Max Hombre',
       tallas: "Talla 10 - 11 - 12 - 13",
       precio: '$250.000'
@@ -43,23 +39,23 @@ export class HombreComponent {
       descripcion: "Nike Court Vision Low",
       tallas: "Talla 10 - 11 - 12 - 13",
       precio: "$250.000",
-      imagen: "assets/tenis4.jpeg"
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982500/tenis4_uiusll.jpg"
     },
     {
       descripcion: "Air Jordan 1 Low SP Travis Scott",
       tallas: "Talla 10 - 11 - 12 - 13",
       precio: "$350.000",
-      imagen: "assets/tenis3.jpeg"
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982500/tenis3_jh5dq9.jpg"
     }
   ]);
 
 
 
-  terminoBusqueda = signal("");
+  terminoBusqueda : String = "";
 
 
     get productosFiltrados(): Producto[] {
-    const termino = this.terminoBusqueda().toLowerCase();
+    const termino = this.terminoBusqueda.toLowerCase();
     return this.productos().filter(p =>
       p.descripcion.toLowerCase().includes(termino)
     );

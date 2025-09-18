@@ -11,7 +11,7 @@ import { HomeUnoComponent } from './home-uno/home-uno.component';
 
 export const routes: Routes = [
     { path: '', component: HomeComponent },
-    {path: 'home', component: HomeComponent },
+    { path: 'home', component: HomeComponent },
     { path: 'login', component: LoginComponent },
     { path: 'mujer', component: MujerComponent },
     { path: 'novedades', component: NovedadesComponent },

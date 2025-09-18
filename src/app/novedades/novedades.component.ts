@@ -26,19 +26,19 @@ export class NovedadesComponent {
 
   productos = signal<Producto[]>([
     {
-      imagen: "assets/tenis8.jpeg",
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1758194671/tenis8_v6yzrc.jpg",
       descripcion: 'Nike Vomero 18',
       tallas: "Talla: 7 - 8 - 9 - 10 - 11",
       precio: "$400.000"
     },
     {
-      imagen: "assets/tenis10.jpeg",
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982499/tenis10_gsk6qg.jpg",
       descripcion: 'Nike Dunk Low x LEGO®',
       tallas: "Talla: 7 - 8 - 9 - 10 - 11 ",
       precio: "$450.000"
     },
     {
-      imagen: "assets/tenis9.jpeg",
+      imagen: "https://res.cloudinary.com/dshqbl8d1/image/upload/v1757982500/tenis9_zahdya.jpg",
       descripcion: 'Nike Ava Rover',
       tallas: "Talla: 7 - 8 - 9 - 10 - 11",
       precio: "$500.000"

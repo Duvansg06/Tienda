@@ -15,13 +15,20 @@
 
 
 
-<div class="contenedor">
-    <div class="tenis" *ngFor="let producto of productosFiltrados">
-        <img [src]="producto.imagen" alt="">
-        <h3>{{ producto.descripcion }}</h3>
-        <p>{{ producto.tallas }}</p>
-        <p>{{ producto.precio }}</p>
-        <button>COMPRAR</button>
-    </div>
+ <div class="contenedor">
+    @if (productosFiltrados.length > 0) {
+     @for (producto of productosFiltrados; track producto.descripcion) {
+       <div class="tenis">
+         <img [src]="producto.imagen" alt="">
+         <h3>{{ producto.descripcion }}</h3>
+         <p>{{ producto.tallas }}</p>
+         <p>{{ producto.precio }}</p>
+         <button>COMPRAR</button>
+         </div>
+        }
+        } @else {
+          <p class="mensaje error">No se encontraron productos con ese criterio.</p>
+        }
 </div>
+  
 <app-footer></app-footer>

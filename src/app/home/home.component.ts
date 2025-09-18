@@ -4,12 +4,13 @@ import { NavComponent } from '../shared/components/nav/nav.component';
 import { FooterComponent } from '../shared/components/footer/footer.component';
 import { HeaderComponent } from '../shared/components/header/header.component';
 import { Router } from '@angular/router';
+import { CommonModule } from '@angular/common';
 
 
 
 @Component({
   selector: 'app-home',
-  imports: [NavComponent, FooterComponent, HeaderComponent],
+  imports: [NavComponent, FooterComponent, HeaderComponent, CommonModule],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 

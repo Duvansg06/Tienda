@@ -1,8 +1,22 @@
-.titulo{
+/* .titulo{
     display: flex;
     justify-content: center;
     color: black;
+} */
+
+.logueado {
+  color: rgb(110, 180, 174);
 }
+.invitado {
+  color: gray;
+}
+
+.titulo-centrado {
+  text-align: center;
+}
+
+
+
 
 .video-portada{
   position: relative;
